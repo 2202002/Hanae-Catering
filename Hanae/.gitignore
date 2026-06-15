@@ -1,0 +1,21 @@
+# Build output
+build/
+nbbuild/
+dist/
+nbdist/
+
+# NetBeans local/private settings
+nbproject/private/
+nbproject/Makefile-*.mk
+nbproject/Package-*.bash
+
+# Compiled Java class files
+*.class
+
+# Logs and temp files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
